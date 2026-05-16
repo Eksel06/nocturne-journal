@@ -7,7 +7,7 @@ function mudarElemento(elemento){
 
     if(elemento == "Conhecimento"){
 
-        symbol.innerHTML = "☿";
+        symbol.innerHTML = "<img src='imagens/conhecimento.png'>";
 
         title.innerHTML = "CONHECIMENTO";
 
@@ -19,7 +19,7 @@ function mudarElemento(elemento){
 
     if(elemento == "Morte"){
 
-        symbol.innerHTML = "☠";
+        symbol.innerHTML = "<img src='imagens/morte.png'>";
 
         title.innerHTML = "MORTE";
 
@@ -31,7 +31,7 @@ function mudarElemento(elemento){
 
     if(elemento == "Sangue"){
 
-        symbol.innerHTML = "🩸";
+        symbol.innerHTML = "<img src='imagens/sangue.png'>";
 
         title.innerHTML = "SANGUE";
 
@@ -43,7 +43,7 @@ function mudarElemento(elemento){
 
     if(elemento == "Energia"){
 
-        symbol.innerHTML = "⚡";
+        symbol.innerHTML = "<img src='imagens/energia.png'>";
 
         title.innerHTML = "ENERGIA";
 

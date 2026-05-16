@@ -53,6 +53,13 @@ body{ /* Estiliza o corpo do site */
     text-align: center; /* Centralizar o texto */
 }
 
+.element-symbol img{
+
+    width:120px;
+
+    height:120px;
+}
+
 .elements-menu{
     display: flex;
     justify-content: center;
@@ -70,4 +77,11 @@ body{ /* Estiliza o corpo do site */
 
 .elements-menu button:hover{
     transform: scale(1.2);
+}
+
+.elements-menu img{
+
+    width:40px;
+
+    height:40px;
 }
