@@ -1,54 +1,73 @@
-body{
-    margin:0;
-    height:100vh;
-    background:#1a1a1a;
-    display: flex;
-    flex-direction: column; 
-    align-items: center;
-    font-family: Georgia;
+body{ /* Estiliza o corpo do site */
+    margin:0; /* Remove a margem do navegador */
+    height:100vh; /* O body ocupa 100% da altura */
+    background:#1a1a1a; /* Cor de fundo */
+    display: flex; /* Ativa o flexbox */
+    flex-direction: column; /* Organiza os elementos em colunas */
+    align-items: center; /* Centraliza o site horizontalmente, deixando ele no meio */
+    font-family: Georgia; /* Fonte usada no site */
 
 }
 
-.tabs{
-    width: 100%;
-    background: #111;
-    padding: 10px;
-    display: flex; 
-    gap: 10px;
+.tabs{ /* Abas superiores */
+    width: 100%; /* Ocupa largura */
+    background: #111; /* Fundo escuro */
+    padding: 10px; /* espaço interno */
+    display: flex; /* Ativa o flexbox */
+    gap: 10px; /* Espaço dos botões */
 }
 
-.tabs button{
-    background: #2a2a2a;
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    cursor: pointer;
-
-}
-
-.book{ 
-    margin-top: 30px;
-    width: 1000px;
-    height: 650px;
-    display: flex;
-    background: #c9b38c;
-    box-shadow: 0px 0px 300px black;
-    border: 100px solid #5a3d2b;
-}
-
-.page{
-    flex: 1;
-    padding: 30px;
-    position: relative;
+.tabs button{ /* Botões das abas */
+    background: #2a2a2a; /* Cor dos botões */
+    color: white; /* Cor do texto */
+    border: none; /* Remove a borda padrão */
+    padding: 10px 20px; /* Espaçamento interno */
+    cursor: pointer; /* Muda o cursor */
 
 }
 
-.left-page{
+.book{ /* Livro, no caso a aparencia da pagina principal */
+    margin-top: 30px; /* Espaço de cima */
+    width: 1000px; /* Largura do livro */
+    height: 650px; /* Altura do livro */
+    display: flex; /* Por algum motivo isso deixa as paginas lado a lado (eu não entendo meu proprio codigo) */
+    background: #c9b38c; /* Cor do papel */
+    box-shadow: 0px 0px 300px black; /* Sombra do livro */
+    border: 100px solid #5a3d2b; /* Borda externa */
+}
+
+.page{ /* Configuração das paginas */
+    flex: 1; /* Cada pagina ocupa metade */
+    padding: 30px; /* Espaço interno */
+    position: relative; /* Posicionamento Absoluto */
+
+}
+
+.left-page{ /* Linha para separar as paginas */
     border-right: 3px solid #5a3d2b;
 
 }
 
-.element-symbol{
-    font-size: 70px;
-    text-align: center;
+.element-symbol{ /* Simbolo do elemento */
+    font-size: 70px; /* Tamanho da letra */
+    text-align: center; /* Centralizar o texto */
+}
+
+.elements-menu{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.elements-menu button{
+    font-size: 40px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.elements-menu button:hover{
+    transform: scale(1.2);
 }

@@ -1,41 +1,76 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-    <head>
-        <meta charset="UTF-8">
-        <title>Diario Nocturne</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <div class="tabs">
-            <button>Elementos</button>
-            <button>Fantasma</button>
-            <button>Evidencias</button>
-        </div>
-        <div class="book">
-            <div class="page left-page">
-                <div class="element-symbol">
-                ☿
-            </div>
-            <h1>CONHECIMENTO</h1>
-            <p>Entidades de Conhecimento manipulam a percepção e distorcem memorias</p>
-            </div>
-            <div class="page rigth-page">
-                <h2>Evidencias</h2>
-                <div class="evidence-list">
-                    <label>
-                        <input type="checkbox">
-                        EMF Nivel 5
-                    </label>
-                    <label>
-                        <input type="checkbox">
-                        Temperatura baixa
-                    </label>
-                    <label>
-                        <input type="checkbox">
-                        Escrita Fantasma
-                    </label>
+<!DOCTYPE html> <!-- Declaração de documento -->
+<html lang="pt-BR"> <!-- Tributo de idioma -->
+    <head> <!-- Cabeça / inicio do site -->
+        <meta charset="UTF-8"> <!-- Para o site entender -->
+        <title>Diario Nocturne</title> <!-- Titulo -->
+        <link rel="stylesheet" href="style.css"> <!-- Puxa o CSS -->
+    </head> <!-- Fechar a cabeça -->
+    <body> <!-- Corpo do site -->
+        <div class="tabs"> <!-- Caixa onde tudo acontece -->
+            <button>Elementos</button> <!-- Botão -->
+            <button>Fantasma</button> <!-- Botão -->
+            <button>Evidencias</button> <!-- Botão -->
+        </div> <!-- Fechar a caixa -->
+        <div class="book"> <!-- Caixa que pega o livro como todo -->
+            <div class="page left-page"> <!-- pagina esquerda  -->
+                <div class="element-symbol" id="symbol">
+                    ☿ <!-- Elemento -->
+                </div> <!-- Fechar caixa -->
+            <h1 id="title">
+                CONHECIMENTO
+            </h1> <!-- Titulo grande -->
+            <p id="description">
+                Entidades de Conhecimento manipulam a percepção e distorcem memorias
+            </p> <!-- Paragrafo -->
+            </div> <!-- Fechar caixa -->
+            <div class="page right-page"> <!-- Pagina direita -->
+                <div class="elements-menu">
+                    <button onclick="mudarElemento('Conhecimento')">
+                        ☿
+                    </button>
+                    <button onclick="mudarElemento('Morte')">
+                        ☠
+                    </button>
+                    <button onclick="mudarElemento('Sangue')">
+                        🩸
+                    </button>
+                    <button onclick="mudarElemento('Energia')">
+                        ⚡
+                    </button>
                 </div>
-            </div>
-        </div>
-    </body>
-</html>
+                <h2>Evidencias</h2> <!-- Subtitulo -->
+                <div class="evidence-list"> <!-- Caixa da lista de evidencias -->
+                    <label> <!-- Rotulo da evidencia -->
+                        <input type="checkbox"> <!-- Caixa de verificação -->
+                        EMF Nivel 5 <!-- Evidencia -->
+                    </label> <!-- Fechar Rotulo da evidencia -->
+                    <label> <!-- Rotulo da evidencia -->
+                        <input type="checkbox"> <!-- Caixa de verificação -->
+                        Temperatura baixa <!-- Evidencia -->
+                    </label> <!-- Fechar Rotulo da evidencia -->
+                    <label> <!-- Rotulo da evidencia -->
+                        <input type="checkbox"> <!-- Caixa de verificação -->
+                        Escrita Fantasma <!-- Evidencia -->
+                    </label> <!-- Fechar Rotulo da evidencia -->
+                    <label>
+                        <input type="checkbox">
+                        Projetor D.O.T.S
+                    </label>
+                    <label>
+                        <input type="checkbox">
+                        Impressões digitais
+                    </label>
+                    <label>
+                        <input type="checkbox">
+                        Orbe Fantasma
+                    </label>
+                    <label>
+                        <input type="checkbox">
+                        Spirit Box
+                    </label>
+                </div> <!-- Fechar caixa -->
+            </div> <!-- Fechar caixa -->
+        </div> <!-- Fechar caixa -->
+         <script src="script.js"></script>
+    </body> <!-- Fechar Corpo -->
+</html> <!-- Fechar html-->
